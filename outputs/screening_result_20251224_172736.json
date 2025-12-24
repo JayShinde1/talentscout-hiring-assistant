@@ -1,0 +1,33 @@
+{
+  "candidate_profile": {
+    "full_name": "Rajiv Khanna",
+    "email": "rajk123@gmail.com",
+    "phone": "0988977865",
+    "years_of_experience": 0,
+    "location": "Jamnagar",
+    "certifications": null
+  },
+  "technical_screening": {
+    "tech_stack": [
+      "C++"
+    ],
+    "technical_questions": {
+      "General": [
+        "What is the difference between the `#include` directives `#include <iostream>` and `#include \"iostream\"` in C++?",
+        "Write a C++ program that declares and initializes an integer variable, then prints its value to the console.",
+        "What is a pointer in C++, and how is it used to store and manipulate memory addresses?",
+        "Implement a simple C++ function that swaps the values of two integer variables using pass-by-reference.",
+        "Explain the concept of operator overloading in C++, and provide an example of overloading the `+` operator for a custom class."
+      ]
+    },
+    "technical_answers": {
+      "General": [
+        "#include <iostream> \u2192 searches in system/library directories.\n#include \"iostream\" \u2192 searches in current directory first, then system directories.",
+        "#include <iostream>\nusing namespace std;\n\nint main() {\n    int num = 42;        // declare and initialize\n    cout << num << endl; // print value\n    return 0;\n}",
+        "A pointer stores the address of a variable and not the value of the variable, so we can manipulate pointer to manipulate memory addresses",
+        "void swap(int &a, int &b) {\n    int temp = a;\n    a = b;\n    b = temp;\n}",
+        "Cant' say"
+      ]
+    }
+  }
+}

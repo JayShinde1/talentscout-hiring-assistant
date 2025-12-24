@@ -1,0 +1,37 @@
+{
+  "candidate_profile": {
+    "full_name": "Riddhi Attare",
+    "email": "riddhia@gmail.com",
+    "phone": "0988796785",
+    "years_of_experience": 0,
+    "location": "Pune",
+    "certifications": null
+  },
+  "technical_screening": {
+    "tech_stack": [
+      "Python",
+      "Fastapi",
+      "MYSQL",
+      "Pydantic",
+      "Langchain"
+    ],
+    "technical_questions": {
+      "General": [
+        "How would you handle validation and serialization of incoming request data in a FastAPI application?",
+        "Can you explain the difference between a relational database like MySQL and a NoSQL database, and give an example of when you would choose one over the other?",
+        "Write a Python function using Pydantic to validate that a given string is a valid email address.",
+        "How would you integrate Langchain into a FastAPI application to provide language model-powered functionality, such as text summarization or sentiment analysis?",
+        "Suppose you have a MySQL database with a table containing millions of rows, and you need to optimize a query that retrieves a specific subset of data; what steps would you take to improve the query's performance?"
+      ]
+    },
+    "technical_answers": {
+      "General": [
+        "To handle validation and serialization of incoming request data in FastAPI, you use Pydantic models. These models define the expected structure and types of the data. When a request is received, FastAPI automatically checks that the data matches the model (validation) and converts it into Python objects. Similarly, response data can be serialized back into JSON using the model, ensuring consistent output and type safety. This approach reduces manual error checking and provides automatic error messages for invalid data.",
+        "A relational database (e.g., MySQL) stores data in structured tables with fixed schemas and supports SQL queries and strong ACID transactions. A NoSQL database (e.g., MongoDB) stores data in flexible formats like documents, key-value pairs, or graphs, allowing for horizontal scaling and dynamic schemas.",
+        "from pydantic import BaseModel, EmailStr, ValidationError\n\nclass User(BaseModel):\n    email: EmailStr\n\ndef validate_email(email: str) -> bool:\n    try:\n        User(email=email)\n        return True\n    except ValidationError:\n        return False",
+        "Can't say",
+        "Use Indexes: Create indexes on columns used in WHERE, JOIN, ORDER BY, and GROUP BY.\n\nSelect Only Needed Columns: Avoid SELECT *; fetch only required fields.\n\nOptimize Query Logic: Rewrite joins, subqueries, or conditions for efficiency.\n\nUse EXPLAIN: Analyze query execution plan to find bottlenecks.\n\nPartitioning/Sharding: Split large tables if applicable.\n\nCaching: Use query caching or external caching (e.g., Redis) for repeated queries.\n\nLimit Results: Use LIMIT when only a subset is needed."
+      ]
+    }
+  }
+}
