@@ -81,6 +81,7 @@ talentscout-hiring-assistant/
 
 
 ⚙️ Installation & Setup
+
 1️⃣ Clone the Repository
 git clone <your-repo-link>
 cd talentscout-hiring-assistant
